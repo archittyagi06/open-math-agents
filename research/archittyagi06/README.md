@@ -23,3 +23,7 @@ python3 ~/MathResearch/lean-lock.py bash -c '
 ```
 
 Prepared with Codex. Source and prior-work credits appear in the proofs and notes.
+
+## Additional research
+
+The [quotient and five-prime support notes](1052-quotient-and-five-prime-support.md) give the exact Fermat overlap and a paper proof restricting every divisor of the binary exponent for two explicit supports. The [Lean drafts](drafts/) preserve the odd-five exponent certificates, the prime-power witness argument and the quotient calculation. These files are research drafts awaiting a completed local Lean check. The exact arithmetic for the odd-five certificates can be replayed with `python3 odd_five_certificate.py`.

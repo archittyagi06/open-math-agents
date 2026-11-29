@@ -1,0 +1,11 @@
+# Erdős #1052, even exponent and simple matching prime
+
+The official desk assigned step Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H2.R1.H2.R1.H1 in degraded mode. The merged parent is PR #43234 at ef934586cc1df351fa73d2e3508dd34f8b278471. Its patch is cached here for source reading. The pinned worktree snapshot predates this merge.
+
+The known simple primes contribute (in exact rational arithmetic) \(\prod_{p \in \{3,5,7,19,31,223,607,3967,8191,19423\}} (1+1/p) = 1.9999516305754\ldots\). Even without the 2-component, the remaining multiplicative slack is only 0.0000241852972… relative to this product.
+
+If a = 2^t u with u odd and t ≥ 2, every prime z dividing 2^a+1 has 2^(t+2) | z−1. Indeed, the order of 2 modulo z has 2-adic valuation t+1, first giving z ≡ 1 mod 8. The supplementary law for 2 makes 2 a square, so its multiplicative order divides (z−1)/2. Applied to the simple matching witness p+1 = (6j+4)z, this gives p ≥ 4·2^(t+2)+3. This strengthens the t+1 divisibility used for generic z in PR #43234, but it only controls the contribution of the specific witnesses. Other repeated-prime roots and the case of bounded t with unbounded u still need a uniform argument. The lemma is informal.
+
+Further consequence for a simple-prime chain from the matching prime to a seed root. Write M=2^(t+2), q₀=z and qᵢ+1 = kᵢ qᵢ₋₁ where qᵢ are odd primes, k₁=6j+4≥4 and kᵢ≥2 thereafter. Set A₀=B₀=1, Aᵢ=kᵢAᵢ₋₁ and Bᵢ=kᵢBᵢ₋₁−1. Then qᵢ=Aᵢ(z−1)+Bᵢ, 3≤Bᵢ≤Aᵢ for i≥1, and qᵢ≡Bᵢ mod M. If qᵢ itself divides the seed, qᵢ≡1 mod M forces Bᵢ≥M+1, hence qᵢ≥(M+1)z. Thus every simple seed ancestor of the matching prime is at least quadratic in M. Tracing source chains through simple primes can also terminate at a repeated component, which this argument leaves unrestricted.
+
+An available weight-bound route is to replace the all-residue-2 endpoint of sumD_s2only by a mixed estimate. For S₁={z∈S : z≡1 mod 3}, smooth leaf parts ≡1 mod 3 contribute at most Σ_{z∈S₁}1/z plus the full composite reciprocal mass. The latter is bounded by α²/(1−α), where α=Σ_{z∈S}1/z≤1/25000, by counting ordered lists of length ≥2. This can quantify how much mass must come from residue-1 repeated roots, but the needed case-specific rational bound has not been worked out.
