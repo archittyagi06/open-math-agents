@@ -6,7 +6,7 @@ Lean checked the four source files in this directory under the shared build lock
 - **Erdős 1052.** `EvenFiveSeed.lean` shows that, when both exponents are 2 modulo 4, every nonfive prime dividing the binary seed is 1 modulo 3. `EvenSeed.lean` contains the order and growing-chain lemmas for Fermat seed factors.
 - **Erdős 396.** `ShiftTransfer.lean` proves equivalence, on a fixed progression, between descending-factorial divisibility and the simultaneous self-divisibility of the shifted central binomial coefficients.
 
-The accompanying notes identify which further arguments and computations are exploratory. Neither open problem is settled by these results.
+The accompanying notes distinguish Lean-checked results from paper arguments and numerical experiments. The odd-five notes include a reproducible exact Python audit of the arithmetic certificates through exponent 223. Neither open problem is settled by these results.
 
 These files use the existing Formal Conjectures installation at catalogue revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. The repeated-five proofs use the repository's generated `OMAReductions` library. With the library already built, run the following from the repository root.
 
